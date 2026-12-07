@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carrito - Minisuper San Lorenzo</title>
+
+    <!-- Estilos principales -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Iconos y funciones de la tienda -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Encabezado y menú de navegación -->
+    <header class="encabezado">
+
+        <nav class="barra-navegacion">
+
+            <!-- Logo de la tienda -->
+            <a href="index.html" class="logo">
+                Minisuper <span>San Lorenzo</span>
+            </a>
+
+            <!-- Botón para abrir el menú en celulares -->
+            <button
+                class="boton-menu-movil"
+                id="botonMenuMovil"
+                aria-label="Abrir menú">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <!-- Opciones principales -->
+            <div class="menu" id="menuPrincipal">
+
+                <a class="enlace-menu" href="index.html">
+                    Inicio
+                </a>
+
+                <a class="enlace-menu" href="productos.html">
+                    Productos
+                </a>
+
+                <!-- Página actual: carrito -->
+                <a class="enlace-menu activo" href="carrito.html">
+                    <i data-lucide="shopping-cart"></i>
+                    Carrito
+                    <span class="contador-carrito">0</span>
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal del carrito -->
+    <main class="pagina-carrito">
+
+        <section class="seccion-productos">
+
+            <!-- Título e indicaciones -->
+            <div class="encabezado-catalogo">
+
+                <div>
+                    <p class="texto-superior">TU COMPRA</p>
+
+                    <h1>Mi carrito</h1>
+
+                    <p class="texto-ayuda">
+                        Revisa los productos y las cantidades antes de enviar tu pedido.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Aquí se muestran los productos agregados -->
+            <div id="listaCarrito" class="lista-carrito"></div>
+
+            <!-- Resumen y total de la compra -->
+            <section class="resumen-carrito">
+
+                <div class="total-carrito">
+
+                    <span>Total de la compra</span>
+
+                    <strong>
+                        ₡<span id="totalCarrito">0</span>
+                    </strong>
+
+                </div>
+
+                <!-- Botones para realizar acciones -->
+                <div class="acciones-carrito">
+
+                    <!-- Regresar al catálogo -->
+                    <a href="productos.html" class="boton-accion seguir-comprando">
+                        <i data-lucide="arrow-left"></i>
+                        <span>Seguir comprando</span>
+                    </a>
+
+                    <!-- Eliminar todos los productos -->
+                    <button
+                        type="button"
+                        id="vaciarCarrito"
+                        class="boton-accion vaciar-carrito">
+
+                        <i data-lucide="trash-2"></i>
+                        <span>Vaciar carrito</span>
+
+                    </button>
+
+                    <!-- Enviar el pedido -->
+                    <button
+                        type="button"
+                        id="enviarPedido"
+                        class="boton-accion enviar-pedido">
+
+                        <i data-lucide="message-circle"></i>
+                        <span>Enviar pedido</span>
+
+                    </button>
+
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+    <!-- Información final de la tienda -->
+    <footer class="pie-pagina">
+
+        <p>
+            &copy; 2026 Minisuper Frutas y Verduras San Lorenzo.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+</body>
+</html>

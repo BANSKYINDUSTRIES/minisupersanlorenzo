@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos - Minisuper San Lorenzo</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Encabezado y menú de navegación -->
+    <header class="encabezado">
+
+        <nav class="barra-navegacion">
+
+            <a href="index.html" class="logo">
+                Minisuper <span>San Lorenzo</span>
+            </a>
+
+            <button
+                class="boton-menu-movil"
+                id="botonMenuMovil"
+                aria-label="Abrir menú"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="menu" id="menuPrincipal">
+
+                <a class="enlace-menu" href="index.html">
+                    Inicio
+                </a>
+
+                <a class="enlace-menu activo" href="productos.html">
+                    Productos
+                </a>
+
+                <a class="enlace-menu" href="carrito.html">
+                    <i data-lucide="shopping-cart"></i>
+                    Carrito
+                    <span class="contador-carrito">0</span>
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Carrusel de categorías -->
+    <section class="zona-categorias" aria-label="Categorías">
+
+        <button
+            class="flecha-carrusel anterior"
+            id="anteriorCategorias"
+            aria-label="Anterior"
+        >
+            <i data-lucide="chevron-left"></i>
+        </button>
+
+        <div
+            class="carrusel categorias-carrusel"
+            id="carruselCategorias"
+        ></div>
+
+        <button
+            class="flecha-carrusel siguiente"
+            id="siguienteCategorias"
+            aria-label="Siguiente"
+        >
+            <i data-lucide="chevron-right"></i>
+        </button>
+
+    </section>
+
+
+    <!-- Contenido principal del catálogo -->
+    <main class="pagina-catalogo">
+
+        <section class="seccion-productos">
+
+            <!-- Encabezado del catálogo -->
+            <div class="encabezado-catalogo">
+
+                <div>
+
+                    <p class="texto-superior">
+                        NUESTRO CATÁLOGO
+                    </p>
+
+                    <h1 id="tituloCatalogo">
+                        Todos los productos
+                    </h1>
+
+                    <p class="texto-ayuda">
+                        Selecciona una categoría o busca el producto que necesitas.
+                    </p>
+
+                </div>
+
+                <a href="carrito.html" class="boton boton-secundario">
+                    <i data-lucide="shopping-cart"></i>
+                    Ver carrito
+                </a>
+
+            </div>
+
+
+            <!-- Barra de búsqueda -->
+            <label class="buscador-contenedor">
+
+                <i data-lucide="search"></i>
+
+                <input
+                    type="search"
+                    id="buscador"
+                    placeholder="Buscar productos..."
+                >
+
+            </label>
+
+
+            <!-- Cuadrícula de productos -->
+            <div
+                class="productos-grid"
+                id="catalogoProductos"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+
+        <p>
+            &copy; 2026 Minisuper Frutas y Verduras San Lorenzo.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración básica de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Inicio - Minisuper San Lorenzo</title>
+
+    <!-- Conexión con los estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Librería de iconos Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Archivo JavaScript del proyecto -->
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+    <header class="encabezado">
+
+        <nav class="barra-navegacion">
+
+            <!-- Logo y nombre del minisuper -->
+            <a href="index.html" class="logo">
+                Minisuper <span>San Lorenzo</span>
+            </a>
+
+            <!-- Botón del menú para dispositivos móviles -->
+            <button class="boton-menu-movil"
+                    id="botonMenuMovil"
+                    aria-label="Abrir menú">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+            <!-- Opciones principales de navegación -->
+            <div class="menu" id="menuPrincipal">
+
+                <a class="enlace-menu activo" href="index.html">
+                    Inicio
+                </a>
+
+                <a class="enlace-menu" href="productos.html">
+                    Productos
+                </a>
+
+                <!-- Acceso al carrito de compras -->
+                <a class="enlace-menu" href="carrito.html">
+
+                    <i data-lucide="shopping-cart"></i>
+
+                    Carrito
+
+                    <!-- Cantidad de productos agregados -->
+                    <span class="contador-carrito">0</span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
+    <main>
+
+        <!-- PORTADA PRINCIPAL DEL MINISUPER -->
+        <section class="portada">
+
+            <div class="contenido-portada">
+
+                <p class="etiqueta-portada">
+                    Minisuper de confianza
+                </p>
+
+                <h1>
+                    Minisuper Frutas y Verduras San Lorenzo
+                </h1>
+
+                <p>
+                    Los productos que necesitas para tu hogar,
+                    en un solo lugar.
+                </p>
+
+                <!-- Botón que dirige al catálogo -->
+                <a href="productos.html" class="boton boton-principal">
+
+                    Ver productos
+
+                    <i data-lucide="arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARRUSEL DE CATEGORÍAS -->
+        <!-- Se muestra debajo de la portada principal -->
+        <section class="zona-categorias" aria-label="Categorías">
+
+            <!-- Botón para desplazarse hacia la izquierda -->
+            <button class="flecha-carrusel anterior"
+                    id="anteriorCategorias"
+                    aria-label="Anterior">
+
+                <i data-lucide="chevron-left"></i>
+
+            </button>
+
+            <!-- Aquí JavaScript carga las categorías -->
+            <div class="carrusel categorias-carrusel"
+                 id="carruselCategorias">
+            </div>
+
+            <!-- Botón para desplazarse hacia la derecha -->
+            <button class="flecha-carrusel siguiente"
+                    id="siguienteCategorias"
+                    aria-label="Siguiente">
+
+                <i data-lucide="chevron-right"></i>
+
+            </button>
+
+        </section>
+
+
+        <!-- SECCIÓN DE PRODUCTOS DESTACADOS -->
+        <section class="seccion-productos destacados">
+
+            <!-- Título y enlace para ver todos los productos -->
+            <div class="encabezado-seccion">
+
+                <div>
+
+                    <p class="texto-superior">
+                        PARA TU HOGAR
+                    </p>
+
+                    <h2>
+                        Productos destacados
+                    </h2>
+
+                </div>
+
+                <!-- Acceso al catálogo completo -->
+                <a class="enlace-ver-todos" href="productos.html">
+
+                    Ver todos
+
+                    <i data-lucide="arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <!-- CARRUSEL DE PRODUCTOS DESTACADOS -->
+            <div class="contenedor-carrusel-productos">
+
+                <!-- Botón para retroceder productos -->
+                <button class="flecha-productos anterior"
+                        id="anteriorProductos"
+                        aria-label="Anterior">
+
+                    <i data-lucide="chevron-left"></i>
+
+                </button>
+
+                <!-- JavaScript carga los productos destacados -->
+                <div class="productos-carrusel"
+                     id="productosDestacados">
+                </div>
+
+                <!-- Botón para avanzar productos -->
+                <button class="flecha-productos siguiente"
+                        id="siguienteProductos"
+                        aria-label="Siguiente">
+
+                    <i data-lucide="chevron-right"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FRANJA INFORMATIVA DEL NEGOCIO -->
+        <section class="franja-informativa">
+
+            <!-- Información sobre los productos -->
+            <div>
+
+                <i data-lucide="shopping-basket"></i>
+
+                <span>
+                    Variedad para tu hogar
+                </span>
+
+            </div>
+
+            <!-- Información sobre los pedidos -->
+            <div>
+
+                <i data-lucide="message-circle"></i>
+
+                <span>
+                    Pedidos por WhatsApp
+                </span>
+
+            </div>
+
+            <!-- Información sobre la atención -->
+            <div>
+
+                <i data-lucide="heart-handshake"></i>
+
+                <span>
+                    Atención cercana
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+
+        <p>
+            &copy; 2026 Minisuper Frutas y Verduras San Lorenzo.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+</body>
+</html>
